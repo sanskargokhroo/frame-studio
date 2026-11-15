@@ -24,7 +24,9 @@ webcam and drawing tools, and optional volume-button controls.
 Android APK 1.1.1 is a preview. The latest splash credit adjustment needs a new build.
 Dashboard recording-state refresh has a known issue. Full device compatibility,
 audio, pause/resume and playback testing remain incomplete.
-Windows compiled download is being prepared.
+Windows portable download contains FrameStudio.exe and supporting runtime files.
+Extract the entire ZIP, then open FrameStudio.exe. Keep its _internal folder beside it.
+Windows builds are unsigned previews.
 
 ## License
 Frame Studio is distributed under the MIT license. Bundled third-party libraries
