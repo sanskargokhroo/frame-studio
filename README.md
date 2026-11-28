@@ -10,18 +10,20 @@ facecam, audio and drawing tools.
 
 **Windows desktop · Android mobile · By Sanskar Gokhroo**
 
-[Download Windows](https://github.com/sanskargokhroo/frame-studio/releases/tag/windows-preview-2026-11-15) · [Download Android APK](https://github.com/sanskargokhroo/frame-studio/releases/tag/android-1.1.1)
+[Download Windows 1.2.1 (ZIP)](https://github.com/sanskargokhroo/frame-studio/releases/download/preview-2026-11-28/Frame-Studio-Windows-1.2.1.zip) · [Download Android 1.2.0 (APK)](https://github.com/sanskargokhroo/frame-studio/releases/download/preview-2026-11-28/Frame-Studio-1.2.0-preview.apk)
 
 </div>
 
-## What is this repository?
+## What's new
 
-This is the official Frame Studio download and product guide.
-Find app builds, screenshots, features, setup steps and release notes here.
+- **Windows 1.2.1** improves microphone timing and voice clarity in recordings. The app uses raw microphone input on supported drivers, keeps microphone volume steady when mixing computer sound, and applies lighter noise reduction. The navy and teal interface and faster webcam processing from 1.2.0 are included.
+- **Android 1.2.0** puts recording controls at the top of the redesigned dashboard. Recording, pause and saving status update automatically. Facecam uses higher camera resolutions where available, and background effects run separately from camera frame processing.
+
+[View release notes](https://github.com/sanskargokhroo/frame-studio/releases/tag/preview-2026-11-28)
 
 ## Windows app
 
-![Frame Studio Windows webcam settings](images/windows-preview.png)
+![Frame Studio 1.2.1 Windows webcam settings](images/windows-1.2.1.jpg)
 
 A desktop recording workspace for lessons, walkthroughs, presentations and product demos.
 
@@ -29,10 +31,10 @@ A desktop recording workspace for lessons, walkthroughs, presentations and produ
 | --- | --- |
 | MP4 recording | Capture your desktop in landscape or portrait with 720p and 1080p output options. |
 | Facecam overlay | Add a round or square camera, drag it into place, resize it and lock its position. Double-click to switch to fullscreen. |
-| Face controls | Adjust brightness, softness and face glow. Add a colored border glow. |
+| Face controls | Turn on auto-enhance for face detail. Adjust brightness, softness, face glow and border glow. |
 | Background effects | Use the original background, blur it, remove it or choose a solid color. |
-| Microphone + computer sound | Record your explanation alongside audio playing on your PC. |
-| Microphone noise reduction | Reduce steady hiss and fan noise in the saved video. |
+| Microphone + computer sound | Record your microphone and computer sound together, with raw microphone capture on supported devices. |
+| Microphone noise reduction | Apply light noise reduction to lower steady fan noise and hiss while preserving quieter speech. |
 | Drawing toolbox | Highlight details with a marker, arrows, boxes, squares and circles. Choose a custom color. |
 | Editable shortcuts | Assign start, pause/resume, stop, webcam and toolbox keys, including numpad keys. |
 | Remembered setup | Keep your selected recording sources, save folder and webcam preferences between launches. |
@@ -54,7 +56,7 @@ Press **Esc** to leave drawing mode and clear your marks.
 
 ## Android app
 
-![Android phone frame preview](images/android-preview.png)
+![Example recording inside an Android phone frame](images/android-preview.png)
 
 Record your phone screen and use floating controls while demonstrating another app.
 
@@ -70,7 +72,7 @@ Record your phone screen and use floating controls while demonstrating another a
 
 ### Install and record on Android
 
-1. Download **Frame-Studio-1.1.1-preview.apk**.
+1. Download **Frame-Studio-1.2.0-preview.apk**.
 2. Allow installation from your download app when Android requests it, then install.
 3. Open Frame Studio and choose recording and audio options.
 4. Grant the permissions needed by the features you select.
@@ -83,13 +85,14 @@ a black rectangle on some devices.
 
 ## Preview build status
 
-These downloads are preview builds. Windows dashboard launch and its compiled
-microphone helper were tested. The Windows build is unsigned.
+These are preview builds. Windows 1.2.1 is unsigned. On the test PC, a 50-second
+1080p recording with two segments decoded successfully. No gaps of 40 ms or longer
+were detected in the middle of either raw microphone track. The portable EXE's
+microphone helper was also tested.
 
-Android APK **1.1.1** is the current downloadable test build. A newer splash-credit
-position adjustment is pending a new APK. Emulator tests covered launch, permissions
-and recording startup. A dashboard recording-status refresh issue was observed.
-Full pause/resume, playback, audio and Android 8 validation remain pending.
+The signed Android 1.2.0 APK installed on an Android 14 emulator. The emulator
+system froze during testing, so saved facecam playback and pause/resume still
+need validation on a physical device.
 
 Face enhancement and upscaling depend on camera quality, focus and lighting.
 Background removal may leave imperfect edges. Noise reduction works best with
